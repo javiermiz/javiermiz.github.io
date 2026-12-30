@@ -1,14 +1,14 @@
 ---
-title: "De no saber qué hacer de mi vida a ganar $100,000 MXN remoto"
+title: "De no saber qué hacer de mi vida a trabajar remoto para empresas gringas"
 description: "Siempre me preguntan cómo conseguí trabajo para empresas gringas. La verdad es que solo optimicé mi LinkedIn y me aventé a hablar inglés."
 published_date: 2025-01-18
 category: "personal"
 draft: false
 seo_title: "Cómo conseguir trabajo remoto para empresas gringas optimizando LinkedIn"
-seo_description: "La estrategia real que me llevó de la incertidumbre a ganar $6k USD mensuales. Todo cambió cuando optimicé mi LinkedIn correctamente."
+seo_description: "La estrategia real que me llevó de la incertidumbre a trabajar remoto para empresas estadounidenses. Todo cambió cuando optimicé mi LinkedIn correctamente."
 ---
 
-Siempre me preguntan cómo conseguí el trabajo que tengo. "¿Cómo le haces para que te contacten empresas estadounidenses?" "¿Qué debería hacer para que me lleguen ofertas?"
+Siempre me preguntan cómo conseguí trabajo remoto. "¿Cómo le haces para que te contacten empresas estadounidenses?" "¿Qué debería hacer para que me lleguen ofertas?"
 
 La verdad es que siento que no he hecho nada especial. Más que nada optimicé mi LinkedIn y me aventé a hablar inglés aunque fuera mal.
 
@@ -36,7 +36,7 @@ Agregué el inglés a mi LinkedIn. Cambié mi perfil completo al inglés. Dejé 
 
 Y ahí empezaron a llegar las propuestas buenas. Todas en inglés, todas requieren inglés.
 
-IBM me contactó. Luego Maven Trading, donde trabajo ahora ganando $6k USD al mes, 100% remoto. También he trabajado en proyectos como el sistema de delivery de Home Depot y campañas de McDonald's.
+IBM me contactó. Luego trabajé en Maven Trading, 100% remoto. También he trabajado en proyectos como el sistema de delivery de Home Depot y campañas de McDonald's.
 
 ## El patrón que descubrí
 
@@ -82,7 +82,7 @@ Desde estos cambios:
 
 - 5-8 mensajes de reclutadores al mes
 - Ofertas de empresas como IBM, Maven Trading
-- Salario de $25k pesos a $120k pesos
+- Un salario varias veces mayor
 - 100% remoto
 
 Y algo curioso: aunque mi CV dice que estudié Ingeniería en Sistemas, nunca nadie me la ha pedido. Ni certificado, ni título, nada. Les importa más lo que puedes hacer.
@@ -112,7 +112,7 @@ Es matemática simple: más oportunidades = mejores ofertas.
 
 ## Mi situación actual
 
-Trabajo para Maven Trading, empresa estadounidense de trading. $6k USD mensuales, 100% remoto, mejor trabajo que he tenido.
+Trabajo como desarrollador independiente, 100% remoto.
 
 Sigo recibiendo ofertas aunque no busque. Mi perfil trabaja 24/7.
 
