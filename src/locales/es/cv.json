@@ -120,12 +120,25 @@
   ],
   "experience": [
     {
+      "company": "Profesional independiente",
+      "role": "Senior Frontend Engineer",
+      "period": "2026 - Presente",
+      "location": "Remoto",
+      "impact_summary": "Desarrollo frontend por contrato: sitios, checkout y temas de Shopify",
+      "tech_stack": ["Astro", "TypeScript", "Shopify/Liquid", "Claude Code"],
+      "key_contributions": [
+        "Arquitectura del sitio, checkout y flujos de pago en Astro SSR y TypeScript",
+        "Tema de Shopify a medida desde Figma para una marca DTC: 20 secciones propias y ~10k líneas de Liquid, CSS y JS sin dependencias",
+        "Bundle builder en la página de producto con cantidad mínima, precio escalonado y Subscribe & Save",
+        "Uso agentes de IA para entregar más rápido, con typecheck, lint, tests y revisión humana antes de cada merge"
+      ]
+    },
+    {
       "icon": "/experience-logos/maven-trading.png",
       "company": "Maven Trading (via PIT Solutions)",
       "role": "Lead Frontend Developer",
-      "period": "2025 - Presente",
+      "period": "2025 - 2026",
       "location": "Remoto",
-      "current": true,
       "impact_summary": "Frontend de una plataforma de trading con alcance internacional: sitio, checkout y pagos",
       "tech_stack": [
         "Astro",
