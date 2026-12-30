@@ -13,9 +13,9 @@ const {
   ogImage,
 } = Astro.props;
 
-const canonicalURL = new URL(Astro.url.pathname, "https://javiermiz.github.io");
+const canonicalURL = new URL(Astro.url.pathname, "https://www.javiermiz.com");
 const ogImageURL = ogImage
-  ? new URL(ogImage, "https://javiermiz.github.io")
+  ? new URL(ogImage, "https://www.javiermiz.com")
   : undefined;
 ---
 

@@ -2,8 +2,8 @@
 export const SITE_CONFIG = {
   title: "Javier Miz Arévalo | Frontend Web Developer",
   description:
-    "Senior Frontend Developer with +5 years of experience specializing in React.js, Next.js, and modern web technologies. Expert in creating responsive, high-performance web applications.",
-  url: "https://javiermiz.github.io/",
+    "Senior Frontend Developer with 8 years of experience specializing in React.js, Next.js, and modern web technologies. Expert in creating responsive, high-performance web applications.",
+  url: "https://www.javiermiz.com/",
   ogImage: "/profile-og.jpg",
   metadata: {
     themeColor: "#dc2626", // Using primary brand color
@@ -13,11 +13,11 @@ export const SITE_CONFIG = {
       "@context": "https://schema.org",
       "@type": "Person",
       name: "Javier Miz Arévalo",
-      jobTitle: "Frontend Developer",
+      jobTitle: "Senior Frontend Engineer",
       description:
-        "Senior Frontend Developer with +5 years of experience specializing in React.js, Next.js, and modern web technologies.",
-      url: "https://javiermiz.github.io/",
-      image: "https://javiermiz.github.io/profile-og.jpg",
+        "Senior Frontend Developer with 8 years of experience specializing in React.js, Next.js, and modern web technologies.",
+      url: "https://www.javiermiz.com/",
+      image: "https://www.javiermiz.com/profile-og.jpg",
       sameAs: [
         "https://github.com/javiermiz",
         "https://www.linkedin.com/in/javier-miz/",

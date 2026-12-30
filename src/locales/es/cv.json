@@ -1,17 +1,18 @@
 {
   "profile": {
     "name": "Javier Miz Arévalo",
-    "role": "Desarrollador Frontend Senior",
-    "location": "Preferentemente remoto",
+    "role": "Senior Frontend Engineer",
+    "location": "Cancún, México · Remoto",
     "availability": "Disponible en 5 semanas",
-    "headline": "Líder Frontend Senior con experiencia en arquitectura headless",
-    "subheadline": "Más de 6 años desarrollando aplicaciones web escalables con enfoque en arquitecturas modernas y liderazgo técnico",
-    "about": "Especializado en el ecosistema React, arquitecturas headless y soluciones de comercio electrónico. Experimentado en liderar equipos de frontend y desarrollar arquitecturas escalables con Astro, Next.js y integración headless con WooCommerce. Sólida experiencia en optimización de rendimiento web y creación de sistemas de componentes mantenibles. Capacidad comprobada para entregar soluciones de alto impacto tanto en startups como en empresas Fortune 500, combinando consistentemente excelencia técnica con liderazgo de equipo y valor comercial."
+    "headline": "Frontend senior para e-commerce, checkout y pagos",
+    "subheadline": "8 años creando productos web con React, TypeScript, Next.js y Astro",
+    "about": "Trabajo con agentes de IA todos los días. Me ayudan a entregar más rápido; la arquitectura, las decisiones técnicas y la calidad de lo que llega a producción son mías. Planeo antes de generar código, reviso lo que vuelve y mantengo obligatorios el typecheck, el lint, los tests y la revisión humana."
   },
   "highlights": [
-    "Lideré el desarrollo completo de sitio web multi-idioma con arquitectura headless usando Astro y WooCommerce API",
-    "Dirigí equipo de frontend implementando integración headless de checkout y sistema de pagos multi-región",
-    "Diseñé e implementé sistema completo de trading challenges con validación por países y múltiples procesadores de pago"
+    "Frontend y checkout de una plataforma de trading internacional, con varias pasarelas de pago, en Astro y TypeScript",
+    "Encontré una vulnerabilidad en la que un pago parcial disparaba la entrega completa, y ayudé a corregirla",
+    "En IBM, para The Home Depot, mejoré la lógica de entregas y redujimos 3.4% las entregas tardías",
+    "Reestructuré un codebase en producción, moviendo 313 archivos, con agentes de IA y un plan escrito"
   ],
   "expertise": {
     "technical_skills": [
@@ -66,6 +67,9 @@
       "Relación con Clientes"
     ],
     "tools_platforms": [
+      "Claude Code",
+      "MCP",
+      "PostHog",
       "Git/GitHub",
       "AWS",
       "Firebase",
@@ -79,10 +83,16 @@
   "projects": [
     {
       "icon": "/project-icons/maven-trading.png",
-      "name": "Maven Trading - Forex Website Headless",
-      "involvement": "Lead Frontend Developer - Arquitecté y desarrollé sitio web completo con Astro, implementando arquitectura headless con WooCommerce, sistema multi-idioma (ES/PT), y checkout personalizado con validación por países",
+      "name": "Maven Trading - Sitio y checkout headless",
+      "involvement": "Lead Frontend Developer - Arquitectura y desarrollo del sitio con Astro sobre WooCommerce headless, en varios idiomas y con checkout propio con validación por países",
       "buttonText": "Ver Proyecto",
-      "note": "Proyecto con arquitectura headless moderna usando Astro, integración WooCommerce API, y sistema de trading challenges"
+      "url": "https://maventrading.com"
+    },
+    {
+      "name": "Claude Pets",
+      "url": "https://github.com/javiermiz/claude-pets",
+      "involvement": "Proyecto personal - App de escritorio que muestra cada sesión de Claude Code como un personaje pixel art y avisa cuál terminó y cuál espera respuesta",
+      "buttonText": "Ver Código"
     },
     {
       "icon": "/project-icons/mc-donalds.png",
@@ -116,7 +126,7 @@
       "period": "2025 - Presente",
       "location": "Remoto",
       "current": true,
-      "impact_summary": "Liderando desarrollo frontend y arquitectura headless para plataforma de trading con alcance internacional",
+      "impact_summary": "Frontend de una plataforma de trading con alcance internacional: sitio, checkout y pagos",
       "tech_stack": [
         "Astro",
         "React",
@@ -127,12 +137,14 @@
         "REST APIs"
       ],
       "key_contributions": [
-        "Lideré el desarrollo completo del sitio web forex con arquitectura headless usando Astro, implementando SSG para máximo rendimiento",
-        "Diseñé e implementé sistema multi-idioma (Inglés/Español/Portugués) con generación estática de páginas por idioma",
-        "Desarrollé integración headless completa con WooCommerce API para sistema de checkout personalizado",
-        "Lideré iniciativas de research y documentación técnica para integración headless de WooCommerce",
-        "Mentoré desarrollador junior en tecnologías Astro y mejores prácticas de desarrollo frontend",
-        "Colaboré estrechamente con equipos de backend, diseño y producto para definir arquitectura técnica"
+        "Lideré el desarrollo del sitio con arquitectura headless en Astro y WooCommerce API, en inglés, español y portugués",
+        "Lideré el desarrollo frontend y el lanzamiento de una nueva marca de trading cripto: auditoría previa, QA y salida a producción",
+        "Construí un servicio de checkout compartido vía CDN que centralizó la lógica de compra y redujo los tiempos de build",
+        "Desarrollé y mantuve flujos de checkout con varias pasarelas de pago",
+        "Encontré una vulnerabilidad en la que un pago parcial disparaba la entrega completa, y ayudé a corregirla",
+        "Implementé el tracking de afiliados y conversiones, con migración hacia server-side",
+        "Mentoré a un desarrollador junior en Astro y buenas prácticas de frontend",
+        "Reestructuré el codebase (313 archivos movidos) e introduje el trabajo con agentes de IA en el equipo: el 67% de los commits pasó a un flujo asistido por IA, sin relajar los controles de calidad"
       ]
     },
     {
